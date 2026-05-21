@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: helloworld-config
+  namespace: default
+data:
+  PORT: "3000"
+  ENV_NAME: "staging"
